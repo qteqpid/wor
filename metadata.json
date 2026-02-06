@@ -1,0 +1,5 @@
+{
+  "name": "全面战争",
+  "description": "A 3D Total War style battle simulator driven by basic physics and narrated by Gemini AI.",
+  "requestFramePermissions": []
+}
